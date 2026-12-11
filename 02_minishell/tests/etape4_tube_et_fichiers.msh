@@ -1,0 +1,5 @@
+# Tubes et redirections ensemble.
+sort < fruits.txt | uniq > uniques.txt
+cat uniques.txt
+cat nombres.txt | tr a-z A-Z | sort > maj.txt
+cat maj.txt

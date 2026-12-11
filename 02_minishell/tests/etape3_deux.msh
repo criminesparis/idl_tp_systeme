@@ -1,0 +1,5 @@
+# Les deux redirections à la fois, sans espaces autour des symboles.
+sort <fruits.txt >trie.txt
+cat trie.txt
+tr a-z A-Z < nombres.txt > majuscules.txt
+cat majuscules.txt

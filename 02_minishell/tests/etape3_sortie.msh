@@ -1,0 +1,7 @@
+# Étape 3. La sortie va dans un fichier, puis on le relit.
+echo premier > resultat.txt
+cat resultat.txt
+echo second > resultat.txt
+cat resultat.txt
+echo ajout >> resultat.txt
+cat resultat.txt

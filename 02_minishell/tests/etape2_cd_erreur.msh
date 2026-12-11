@@ -1,0 +1,3 @@
+# Un cd raté laisse le shell où il était.
+cd dossier_absent
+cat nombres.txt

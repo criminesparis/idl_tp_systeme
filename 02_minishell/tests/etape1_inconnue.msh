@@ -1,0 +1,5 @@
+# Une commande introuvable ne doit pas arrêter le shell. Le fils qui a
+# raté son exec doit se terminer, avec le code 127.
+commande_qui_n_existe_pas
+echo le shell continue
+commande_qui_n_existe_pas

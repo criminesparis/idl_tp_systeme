@@ -1,0 +1,3 @@
+# Plusieurs tubes sur une ligne, comptage des fruits par ordre décroissant.
+cat fruits.txt | sort | uniq -c | sort -r | head -1
+sort fruits.txt | uniq | wc -l

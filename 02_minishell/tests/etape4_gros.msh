@@ -1,0 +1,4 @@
+# Un tube ne contient que 64 Ko: les deux commandes doivent tourner en même
+# temps, sinon la première reste bloquée quand le tube est plein.
+seq 1 200000 | wc -l
+seq 1 200000 | tail -1

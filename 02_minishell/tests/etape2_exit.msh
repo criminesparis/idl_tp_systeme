@@ -1,0 +1,4 @@
+# exit arrête le shell avec le code demandé. La suite n'est pas lue.
+echo avant
+exit 3
+echo jamais affiché

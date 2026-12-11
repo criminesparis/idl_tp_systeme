@@ -1,0 +1,6 @@
+# Étape 1. Une commande simple, avec ou sans arguments.
+echo bonjour
+echo un deux   trois
+cat nombres.txt
+wc -l fruits.txt
+ls dossier

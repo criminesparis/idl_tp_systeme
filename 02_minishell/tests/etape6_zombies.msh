@@ -1,0 +1,7 @@
+# Les fils d'arrière-plan terminés ne restent pas à l'état de zombie.
+# La dernière ligne compte les fils du shell dont l'état commence par Z.
+sleep 0.2 &
+sleep 0.2 &
+sleep 1
+echo vérification
+sh -c 'ps -ax -o ppid= -o stat= | awk -v p=$PPID "\$1 == p && \$2 ~ /^Z/ { n++ } END { print n + 0 }"'

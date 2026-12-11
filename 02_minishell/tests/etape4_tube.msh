@@ -1,0 +1,4 @@
+# Étape 4. Un tube relie la sortie d'une commande à l'entrée de la suivante.
+cat fruits.txt | wc -l
+ls dossier | wc -l
+cat fruits.txt | sort

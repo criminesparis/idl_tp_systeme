@@ -1,0 +1,4 @@
+# Étape 6. Une commande suivie de & ne bloque pas le shell.
+sh -c 'sleep 1 ; echo tard' &
+echo tout de suite
+sleep 2

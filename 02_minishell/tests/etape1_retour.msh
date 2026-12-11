@@ -1,0 +1,3 @@
+# Le code de retour du shell est celui de la dernière commande.
+echo avant
+false

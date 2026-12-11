@@ -1,0 +1,3 @@
+# Les guillemets sont traités par parse.c, vous n'avez rien à faire.
+echo "deux  espaces" 'et un | qui reste du texte'
+sh -c 'echo lancé par un autre shell'

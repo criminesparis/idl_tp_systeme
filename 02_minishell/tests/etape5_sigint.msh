@@ -1,0 +1,5 @@
+# Étape 5. Le shell survit à SIGINT, le signal de Ctrl-C.
+sh -c 'kill -INT $PPID'
+echo le shell a survécu
+sh -c 'kill -INT $$ ; sleep 1 ; echo la commande aurait dû mourir'
+echo et le shell continue

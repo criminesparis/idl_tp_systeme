@@ -1,0 +1,5 @@
+# Étape 2. cd change le répertoire du shell lui-même.
+cd dossier
+cat fichier.txt
+cd ..
+cat nombres.txt
